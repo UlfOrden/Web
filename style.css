@@ -1,0 +1,83 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    padding-top: 60px;
+}
+
+/* III & IV */
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+/* VI */
+.intro::first-letter{
+    font-size: 30px;
+    color: red;
+}
+
+/* VII */
+h2::before{
+    content: "★ ";
+}
+
+/* II */
+section{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* V */
+.service{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+
+    /* X */
+    animation: fade 1s;
+}
+
+/* IX */
+.service:hover{
+    background-color: lightblue;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* VIII */
+input[type="text"]:focus,
+input[type="email"]:focus{
+    border: 2px solid blue;
+    outline: none;
+}
+
+/* II */
+@media (min-width: 768px){
+    section{
+        flex-direction: row;
+        gap: 10px;
+    }
+}
+
+/* X */
+@keyframes fade{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
